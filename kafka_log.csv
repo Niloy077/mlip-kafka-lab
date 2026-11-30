@@ -1,0 +1,80 @@
+{"city": "New York", "timestamp": "2026-11-15 16:41:06", "temperature_f": 72} 
+{"city": "Toronto", "timestamp": "2026-11-15 16:41:08", "temperature_f": 68} 
+{"city": "London", "timestamp": "2026-11-15 16:41:08", "temperature_f": 59} 
+{"city": "Toronto", "timestamp": "2026-11-15 16:41:09", "temperature_f": 68} 
+{"city": "Pittsburgh", "timestamp": "2026-11-15 16:41:09", "temperature_f": 64} 
+{"city": "London", "timestamp": "2026-11-15 16:41:10", "temperature_f": 59} 
+{"city": "Pittsburgh", "timestamp": "2026-11-15 16:41:10", "temperature_f": 64} 
+{"city": "New York", "timestamp": "2026-11-15 16:41:11", "temperature_f": 72} 
+{"city": "London", "timestamp": "2026-11-15 16:41:12", "temperature_f": 59} 
+{"city": "London", "timestamp": "2026-11-15 16:41:12", "temperature_f": 59} 
+{"city": "London", "timestamp": "2026-11-15 16:41:13", "temperature_f": 59} 
+{"city": "Dhaka", "timestamp": "2026-11-15 16:41:13", "temperature_f": 86} 
+{"city": "Pittsburgh", "timestamp": "2026-11-15 16:41:14", "temperature_f": 64} 
+{"city": "Pittsburgh", "timestamp": "2026-11-15 16:41:14", "temperature_f": 64} 
+{"city": "London", "timestamp": "2026-11-15 16:41:15", "temperature_f": 59} 
+{"city": "Toronto", "timestamp": "2026-11-15 16:41:16", "temperature_f": 68} 
+{"city": "Toronto", "timestamp": "2026-11-15 16:41:16", "temperature_f": 68} 
+{"city": "London", "timestamp": "2026-11-15 16:41:17", "temperature_f": 59} 
+{"city": "Dhaka", "timestamp": "2026-11-15 16:41:17", "temperature_f": 86} 
+{"city": "Toronto", "timestamp": "2026-11-15 16:41:18", "temperature_f": 68} 
+{"city": "New York", "timestamp": "2026-11-15 16:41:06", "temperature_f": 72} 
+{"city": "Toronto", "timestamp": "2026-11-15 16:41:08", "temperature_f": 68} 
+{"city": "London", "timestamp": "2026-11-15 16:41:08", "temperature_f": 59} 
+{"city": "Toronto", "timestamp": "2026-11-15 16:41:09", "temperature_f": 68} 
+{"city": "Pittsburgh", "timestamp": "2026-11-15 16:41:09", "temperature_f": 64} 
+{"city": "London", "timestamp": "2026-11-15 16:41:10", "temperature_f": 59} 
+{"city": "Pittsburgh", "timestamp": "2026-11-15 16:41:10", "temperature_f": 64} 
+{"city": "New York", "timestamp": "2026-11-15 16:41:11", "temperature_f": 72} 
+{"city": "London", "timestamp": "2026-11-15 16:41:12", "temperature_f": 59} 
+{"city": "London", "timestamp": "2026-11-15 16:41:12", "temperature_f": 59} 
+{"city": "London", "timestamp": "2026-11-15 16:41:13", "temperature_f": 59} 
+{"city": "Dhaka", "timestamp": "2026-11-15 16:41:13", "temperature_f": 86} 
+{"city": "Pittsburgh", "timestamp": "2026-11-15 16:41:14", "temperature_f": 64} 
+{"city": "Pittsburgh", "timestamp": "2026-11-15 16:41:14", "temperature_f": 64} 
+{"city": "London", "timestamp": "2026-11-15 16:41:15", "temperature_f": 59} 
+{"city": "Toronto", "timestamp": "2026-11-15 16:41:16", "temperature_f": 68} 
+{"city": "Toronto", "timestamp": "2026-11-15 16:41:16", "temperature_f": 68} 
+{"city": "London", "timestamp": "2026-11-15 16:41:17", "temperature_f": 59} 
+{"city": "Dhaka", "timestamp": "2026-11-15 16:41:17", "temperature_f": 86} 
+{"city": "Toronto", "timestamp": "2026-11-15 16:41:18", "temperature_f": 68} 
+{"city": "New York", "timestamp": "2026-11-15 16:41:06", "temperature_f": 72} 
+{"city": "Toronto", "timestamp": "2026-11-15 16:41:08", "temperature_f": 68} 
+{"city": "London", "timestamp": "2026-11-15 16:41:08", "temperature_f": 59} 
+{"city": "Toronto", "timestamp": "2026-11-15 16:41:09", "temperature_f": 68} 
+{"city": "Pittsburgh", "timestamp": "2026-11-15 16:41:09", "temperature_f": 64} 
+{"city": "London", "timestamp": "2026-11-15 16:41:10", "temperature_f": 59} 
+{"city": "Pittsburgh", "timestamp": "2026-11-15 16:41:10", "temperature_f": 64} 
+{"city": "New York", "timestamp": "2026-11-15 16:41:11", "temperature_f": 72} 
+{"city": "London", "timestamp": "2026-11-15 16:41:12", "temperature_f": 59} 
+{"city": "London", "timestamp": "2026-11-15 16:41:12", "temperature_f": 59} 
+{"city": "London", "timestamp": "2026-11-15 16:41:13", "temperature_f": 59} 
+{"city": "Dhaka", "timestamp": "2026-11-15 16:41:13", "temperature_f": 86} 
+{"city": "Pittsburgh", "timestamp": "2026-11-15 16:41:14", "temperature_f": 64} 
+{"city": "Pittsburgh", "timestamp": "2026-11-15 16:41:14", "temperature_f": 64} 
+{"city": "London", "timestamp": "2026-11-15 16:41:15", "temperature_f": 59} 
+{"city": "Toronto", "timestamp": "2026-11-15 16:41:16", "temperature_f": 68} 
+{"city": "Toronto", "timestamp": "2026-11-15 16:41:16", "temperature_f": 68} 
+{"city": "London", "timestamp": "2026-11-15 16:41:17", "temperature_f": 59} 
+{"city": "Dhaka", "timestamp": "2026-11-15 16:41:17", "temperature_f": 86} 
+{"city": "Toronto", "timestamp": "2026-11-15 16:41:18", "temperature_f": 68} 
+{"city": "London", "timestamp": "2026-11-15 16:50:55", "temperature_f": 59} 
+{"city": "Dhaka", "timestamp": "2026-11-15 16:50:56", "temperature_f": 86} 
+{"city": "New York", "timestamp": "2026-11-15 16:50:56", "temperature_f": 72} 
+{"city": "Pittsburgh", "timestamp": "2026-11-15 16:50:57", "temperature_f": 64} 
+{"city": "Toronto", "timestamp": "2026-11-15 16:50:57", "temperature_f": 68} 
+{"city": "Pittsburgh", "timestamp": "2026-11-15 16:50:58", "temperature_f": 64} 
+{"city": "Pittsburgh", "timestamp": "2026-11-15 16:50:59", "temperature_f": 64} 
+{"city": "Pittsburgh", "timestamp": "2026-11-15 16:50:59", "temperature_f": 64} 
+{"city": "New York", "timestamp": "2026-11-15 16:51:00", "temperature_f": 72} 
+{"city": "Pittsburgh", "timestamp": "2026-11-15 16:51:00", "temperature_f": 64} 
+{"city": "Toronto", "timestamp": "2026-11-15 16:51:01", "temperature_f": 68} 
+{"city": "Toronto", "timestamp": "2026-11-15 16:51:01", "temperature_f": 68} 
+{"city": "Dhaka", "timestamp": "2026-11-15 16:51:02", "temperature_f": 86} 
+{"city": "Toronto", "timestamp": "2026-11-15 16:51:02", "temperature_f": 68} 
+{"city": "Toronto", "timestamp": "2026-11-15 16:51:03", "temperature_f": 68} 
+{"city": "New York", "timestamp": "2026-11-15 16:51:04", "temperature_f": 72} 
+{"city": "Dhaka", "timestamp": "2026-11-15 16:51:04", "temperature_f": 86} 
+{"city": "New York", "timestamp": "2026-11-15 16:51:05", "temperature_f": 72} 
+{"city": "Pittsburgh", "timestamp": "2026-11-15 16:51:05", "temperature_f": 64} 
+{"city": "Toronto", "timestamp": "2026-11-15 16:51:06", "temperature_f": 68} 
